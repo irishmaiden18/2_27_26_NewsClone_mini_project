@@ -91,8 +91,10 @@ Read through the [API's documentation](https://github.com/HackerNews/API) and
 answer the following questions:
 
 1) What endpoint can be used to get the IDs of the top stories?
+    https://hacker-news.firebaseio.com/v0/beststories.json
 
 2) What endpoint can be used to get the details of a story using its ID?
+    https://hacker-news.firebaseio.com/v0/item/5678.json
 
 #### 4. Getting the top stories' IDs
 
